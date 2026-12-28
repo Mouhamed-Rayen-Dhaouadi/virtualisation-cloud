@@ -122,4 +122,4 @@ Des serveurs avec la virtualisation **ne suffisent pas** pour avoir un cloud. Il
 3. Une **région** est une zone géographique qui contient au moins 3 AZ. Une **AZ** est un ou plusieurs data centers isolés dans cette région.
 
 ---
-[← Cours précédent](03_Virtualisation_des_serveurs_Ch2.md) · [Sommaire](../README.md) · [Cours suivant →](05_IaaS_PaaS_SaaS_Ch6.md)
+[← Cours précédent](03c_Infrastructure_virtualisee_Ch4.md) · [Sommaire](../README.md) · [Cours suivant →](05_IaaS_PaaS_SaaS_Ch6.md)

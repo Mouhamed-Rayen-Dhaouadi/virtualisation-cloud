@@ -102,4 +102,4 @@ Imagine un déménagement :
 3. Il y a trop de **dirty pages** : on recopie sans arrêt, la migration est longue et charge le réseau. Le **post-copy** est mieux, car chaque page est copiée une seule fois.
 
 ---
-[← Cours précédent](02_Autres_formes_de_virtualisation_Ch1.md) · [Sommaire](../README.md) · [Cours suivant →](04_Bases_du_cloud_Ch5.md)
+[← Cours précédent](02_Autres_formes_de_virtualisation_Ch1.md) · [Sommaire](../README.md) · [Cours suivant →](03b_Conteneurs_et_Docker_Ch3.md)
